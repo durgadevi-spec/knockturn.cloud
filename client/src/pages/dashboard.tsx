@@ -58,7 +58,7 @@ const QUICK_LINKS: QuickLink[] = [
     title: "TimeStrap",
     description: "Track your work hours and manage timesheets",
     icon: History,
-    url: "https://timestrap.space",
+    url: "http://147.93.28.144:5003/",
     color: "from-blue-500 to-blue-600",
     bgColor: "bg-blue-50",
     iconColor: "text-blue-600",
